@@ -1,0 +1,31 @@
+{
+  "name": "@striderlabs/mcp-coinbase",
+  "version": "1.0.0",
+  "description": "MCP server for Coinbase crypto exchange - browser-automated tools for prices, portfolio, and trading",
+  "mcpName": "io.github.markswendsen-code/mcp-coinbase",
+  "main": "dist/index.js",
+  "bin": {
+    "mcp-coinbase": "dist/index.js"
+  },
+  "scripts": {
+    "build": "esbuild src/index.ts --bundle --platform=node --target=node18 --outfile=dist/index.js --external:playwright --external:playwright-core --external:playwright-extra --external:puppeteer-extra-plugin-stealth --external:puppeteer-extra-plugin",
+    "dev": "tsx src/index.ts",
+    "pack": "npm pack"
+  },
+  "keywords": ["mcp", "coinbase", "crypto", "bitcoin", "ethereum", "trading"],
+  "author": "Strider Labs",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "playwright": "^1.49.0",
+    "playwright-extra": "^4.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2",
+    "zod": "^3.22.4"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "esbuild": "^0.24.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  }
+}
